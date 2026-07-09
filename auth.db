@@ -1,0 +1,4 @@
+# Demo-only authentication database for coursework testing.
+# Format: username:password
+student:Password123!
+alice:correct horse battery staple
