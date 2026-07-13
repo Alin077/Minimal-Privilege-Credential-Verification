@@ -1,0 +1,4 @@
+Normal program: exiting safely.
+[Sat Jul 11 18:55:29 2026] Parent created child and started supervision.
+[Sat Jul 11 18:55:29 2026] Child exited normally with code 0.
+[Sat Jul 11 18:55:36 2026] Sandbox decision: child completed within policy.

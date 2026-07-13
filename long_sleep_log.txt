@@ -1,0 +1,4 @@
+[Sat Jul 11 18:55:40 2026] Parent created child and started supervision.
+[Sat Jul 11 18:55:45 2026] Time limit exceeded. Sending SIGTERM to child.
+[Sat Jul 11 18:55:45 2026] Child terminated by signal 15.
+[Sat Jul 11 18:55:47 2026] Sandbox decision: child exceeded allowed runtime.
