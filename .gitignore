@@ -1,0 +1,13 @@
+# Build outputs
+Backend
+Frontend
+Task2/Sandbox
+Task2/test_binaries/cpu_hog
+Task2/test_binaries/memory_hog
+Task2/test_binaries/sleeper
+src/backend
+src/frontend
+
+# Runtime evidence generated locally
+Task2/logs/
+

@@ -1,4 +1,11 @@
-# Privilege-Separated Password Validation
+# Minimal Privilege Credential Verification and Sandbox Coursework
+
+This repository contains the practical implementation for Task 1 and Task 2.
+
+- Task 1: Privilege separation in password validation.
+- Task 2: User-space malware analysis sandbox.
+
+## Task 1: Privilege-Separated Password Validation
 
 This folder contains the coding part for Task 1. It uses two independent C executables:
 
@@ -63,3 +70,32 @@ Then run `./Frontend` as a normal user from another terminal. After validation, 
 ## Notes
 
 The `auth.db` file is a tiny demo credential store so the program can be tested. A production system should use a proper password hashing scheme such as yescrypt, bcrypt, scrypt, or Argon2 through a trusted system library.
+
+## Task 2: User-Space Malware Analysis Sandbox
+
+Task 2 is located in:
+
+```text
+Task2/
+```
+
+It contains:
+
+- `Task2/Sandbox.c`
+- `Task2/test_binaries/cpu_hog.c`
+- `Task2/test_binaries/memory_hog.c`
+- `Task2/test_binaries/sleeper.c`
+- `Task2/Makefile`
+- `Task2/README.md`
+
+Build and test Task 2 on Linux, Kali, Ubuntu, or WSL:
+
+```sh
+cd Task2
+make
+./Sandbox --time 3 --mem 50 ./test_binaries/sleeper
+./Sandbox --time 5 --mem 50 ./test_binaries/cpu_hog
+./Sandbox --time 10 --mem 30 ./test_binaries/memory_hog
+```
+
+The sandbox demonstrates `fork()`, `execve()`, parent-side monitoring, `/proc` resource observation, `pthread` concurrent monitors, C11 atomic shared state, and signal-based termination using `SIGTERM` and `SIGKILL`.
